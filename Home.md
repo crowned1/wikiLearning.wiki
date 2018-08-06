@@ -16,7 +16,7 @@
   Response:
   { "Status": "success", "statusCode": "10000", "statusMessage": "Operation Performed Successfully", "responseData": "... }</pre>
 </details>
-<hr>
+
 * disableUser
 <details>
   <summary>
