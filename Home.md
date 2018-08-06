@@ -17,10 +17,9 @@
   { "Status": "success", "statusCode": "10000", "statusMessage": "Operation Performed Successfully", "responseData": "... }</pre>
 </details>
 
-* disableUser
 <details>
   <summary>
-    More Details
+    disableUser
   </summary>
   <pre>Method:
     Post
