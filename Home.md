@@ -3,10 +3,10 @@
 ## TOC
 
 ### User Management
-* createUser
+
 <details>
   <summary>
-    More Details
+    * createUser
   </summary>
   <pre>Method:
     Post
